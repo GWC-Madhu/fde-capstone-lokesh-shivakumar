@@ -1,0 +1,11 @@
+Customer Id,First Name,Last Name,Email,Country,Subscription Date
+C001, Asha ,Rao,Asha@EXAMPLE.ORG,India,2024-01-15
+C002,Ravi,Kumar,ravi@example.org,India,2024-02-29
+C003,,Shah,shah@example.org,India,2024-03-10
+C004,Maya,Das,invalid-email,India,2024-04-05
+C002,Reena,Patel,reena@example.org,India,2024-06-01
+C005,John,Lee,john@example.org,Canada,2025-02-29
+C006,Sara,Ali,sara@example.org,UAE,2024-07-20
+C007,Mei,Chen,mei@example.org,Singapore,2024-08-12
+C008,Sam,Wilson,sam@example.org,,2024-09-03
+C009,Noah,Smith,noah@example.org,Australia,2024-10-21

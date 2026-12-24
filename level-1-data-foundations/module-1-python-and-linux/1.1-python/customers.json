@@ -1,0 +1,42 @@
+[
+    {
+        "Customer Id": "C001",
+        "First Name": "Asha",
+        "Last Name": "Rao",
+        "Email": "Asha@example.org",
+        "Country": "India",
+        "Subscription Date": "2024-01-15"
+    },
+    {
+        "Customer Id": "C002",
+        "First Name": "Ravi",
+        "Last Name": "Kumar",
+        "Email": "ravi@example.org",
+        "Country": "India",
+        "Subscription Date": "2024-02-29"
+    },
+    {
+        "Customer Id": "C006",
+        "First Name": "Sara",
+        "Last Name": "Ali",
+        "Email": "sara@example.org",
+        "Country": "UAE",
+        "Subscription Date": "2024-07-20"
+    },
+    {
+        "Customer Id": "C007",
+        "First Name": "Mei",
+        "Last Name": "Chen",
+        "Email": "mei@example.org",
+        "Country": "Singapore",
+        "Subscription Date": "2024-08-12"
+    },
+    {
+        "Customer Id": "C009",
+        "First Name": "Noah",
+        "Last Name": "Smith",
+        "Email": "noah@example.org",
+        "Country": "Australia",
+        "Subscription Date": "2024-10-21"
+    }
+]
