@@ -1,0 +1,17 @@
+10 endpoints:
+Testing 10 customer API endpoints
+Sequential   | 10/10 succeeded | 2.034s
+Asyncio      | 10/10 succeeded | 0.211s
+Threads      | 10/10 succeeded | 0.244s
+Asyncio speedup: 9.64x
+Threads speedup: 8.33x
+PASS: all calls succeeded and asyncio was faster.
+
+50 endpoints:
+Testing 50 customer API endpoints
+Sequential   | 50/50 succeeded | 10.172s
+Asyncio      | 50/50 succeeded | 0.234s
+Threads      | 50/50 succeeded | 1.092s
+Asyncio speedup: 43.53x
+Threads speedup: 9.31x
+PASS: all calls succeeded and asyncio was faster.
