@@ -1,0 +1,16 @@
+=== Health check ===
+uid=996(capstone_service) gid=991(capstone_service) groups=991(capstone_service)
+drwxr-x--- 2 capstone_service capstone_service 4096 Dec 28 15:38 /opt/fde-capstone
+-rw-r----- 1 capstone_service capstone_service 46 Dec 28 15:38 /opt/fde-capstone/app.env
+Environment: development
+=== Disk space ===
+Filesystem      Size  Used Avail Use% Mounted on
+overlay          32G  7.1M   30G   1% /
+=== Running processes (first five entries) ===
+    PID USER     COMMAND
+      1 root     supervisord
+      6 root     log_forwarder
+     49 root     bash
+    136 root     sleep
+    210 root     log_forwarder
+Health check passed.
